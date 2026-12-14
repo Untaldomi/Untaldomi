@@ -23,7 +23,7 @@ Practical engineering portfolio focused on **automated multimedia production pip
 
 ## 📺 Live Production Showcase: *Mundo Triste y Loco*
 
-My private automation architecture powers the continuous production and multi-platform distribution of **Mundo Triste y Loco** — verifiable directly across all four public channels (**153 unique video assets rendered** and **325 deduplicated cross-platform dispatches logged**, Oct–Dec 2026):
+My private automation architecture powers the continuous production and multi-platform distribution of **Mundo Triste y Loco** *(a Spanish-language visual essay & micro-documentary media brand)* — verifiable directly across all four public channels (**153 unique video assets rendered** and **325 deduplicated cross-platform dispatches logged**, Oct–Dec 2026):
 
 * **YouTube:** [@MundoTristeyLoco](https://www.youtube.com/@MundoTristeyLoco) — Visual essays, Shorts, and narrated micro-documentaries.
 * **TikTok:** [@mundotristeyloco](https://www.tiktok.com/@mundotristeyloco) — Vertical `9:16` visual stories with synchronized subtitles.
