@@ -7,6 +7,10 @@
 
 Practical engineering portfolio focused on **automated multimedia production pipelines**, **AI quality evaluation**, **Windows Blue Team defensive tooling**, and **IT/network infrastructure operations**.
 
+> **🧭 Philosophy — Learning in Public (With IP Boundaries):**  
+> This portfolio documents what I am actively building and learning using practical tools. To protect intellectual property and operational security, I intentionally share **architectural blueprints, starter guides, and defensive utilities** rather than exposing 100% of my private production codebase or secret sauce.  
+> **Constructive feedback is always welcome:** if you are an experienced engineer or security practitioner and spot a better pattern, edge case, or best practice I can improve, please open an Issue — I'm here to sharpen my craft.
+
 ---
 
 ## 🎯 Core Areas of Work
